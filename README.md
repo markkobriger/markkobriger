@@ -13,7 +13,6 @@ I'm a business owner and operations professional pursuing a degree in Informatio
 | [Professional portfolio](https://github.com/markkobriger/markkobriger.github.io) | Responsive website built with HTML, CSS and GitHub Pages. |
 | [Painted Horizons LLC website](https://github.com/markkobriger/paintedhorizonsllc-site) | Business website and customer-facing information. |
 | [Information technology coursework](https://github.com/markkobriger/InfoTechClass) | Coursework and experimentation in Jupyter/Google Colab. |
-| [Home automation simulation](https://github.com/markkobriger/Home-Automation-Simulated-Environment) | Collaborative Java coursework exploring object-oriented design. |
 | C++ inventory and sales system | Team project; developed the product class hierarchy, validation and stock-management logic. |
 | Statistical modeling and association rule mining | R/RStudio coursework exploring regression, model evaluation and transaction patterns. |
 
